@@ -9,8 +9,7 @@ and monitored service.
 
 | Role | Name | GitHub |
 |---|---|---|
-| Partner A | *your name* | `@your-handle` |
-| Partner B | *your name* | `@your-handle` |
+| Developer | YOUR FULL NAME | `@marc007-ux` |
 
 ## Requirements
 
